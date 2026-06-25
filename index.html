@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dy Luxo — Semi Joias</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="joalheria.css" />
+  <link rel="stylesheet" href="extras.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="#">Grupo Dy Luxo</a>
+    <span class="topbar-sep">·</span>
+    <span class="topbar-sep">·</span>
+  </div>
+
+  <header>
+    <div class="header-inner">
+
+      <a href="#" class="logo">
+        <img src="img/logo.jpg" alt="Dy Luxo Semi Joias" style="width: 50px; height: 50px; object-fit: contain; border-radius: 50%;">
+        Dy Luxo
+      </a>
+
+      <div class="header-search">
+        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="text" placeholder="Olá, o que você procura?" />
+      </div>
+
+      <div class="header-actions">
+        <a href="#" class="header-account">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          Minha conta
+        </a>
+        <a href="#" class="header-cart">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-badge">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="highlight">Lançamentos</a>
+      <a href="#brincos">Brincos</a>
+      <a href="#colares">Colares</a>
+      <a href="#pulseiras">Pulseiras</a>
+      <a href="#personalizados">Personalizados</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg-circle c1"></div>
+    <div class="hero-bg-circle c2"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Nova Coleção</div>
+      <div class="hero-title">
+        Brincos
+        <span>Em todos os estilos</span>
+      </div>
+      <a href="#brincos" class="hero-cta">EU QUERO</a>
+    </div>
+    <div class="hero-rings">
+      <div class="ring-shape"></div>
+      <div class="ring-shape"></div>
+      <div class="ring-shape"></div>
+    </div>
+  </section>
+
+  <div class="benefits">
+    <div class="benefits-inner">
+      <div class="benefit-item">
+        <div class="benefit-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M8 12h8M12 8v8"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <strong>Compre 1 ganhe 1</strong>
+          <small>Promoções especiais</small>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="1" y="3" width="15" height="13" rx="1"/>
+            <path d="M16 8h4l3 3v5h-7V8z"/>
+            <circle cx="5.5" cy="18.5" r="2.5"/>
+            <circle cx="18.5" cy="18.5" r="2.5"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <strong>Frete Grátis</strong>
+          <small>Consulte sua região</small>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="5" width="20" height="14" rx="2"/>
+            <line x1="2" y1="10" x2="22" y2="10"/>
+          </svg>
+        </div>
+        <div class="benefit-text">
+          <strong>Compra facilitada</strong>
+          <small>Em até 12x sem juros</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-categories">
+    <div class="section-heading">
+      <h2>Explore</h2>
+      <h3>As escolhas mais amadas<br>pelas nossas clientes</h3>
+    </div>
+    <div class="categories">
+      <div class="cat-grid">
+
+        <a href="#" class="cat-card brincos" id="brincos">
+          <div class="cat-card-bg"></div>
+          <img src="img/brincos2.jpg" alt="Brincos Dy Luxo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-body">
+            <span class="cat-label">Categoria</span>
+            <h4>Brincos</h4>
+            <div class="cat-btn">Ver coleção</div>
+          </div>
+        </a>
+
+        <a href="#" class="cat-card colares" id="colares">
+          <div class="cat-card-bg"></div>
+          <img src="img/colares2.jpg" alt="Colares Dy Luxo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-body">
+            <span class="cat-label">Categoria</span>
+            <h4>Colares</h4>
+            <div class="cat-btn">Ver coleção</div>
+          </div>
+        </a>
+
+        <a href="#" class="cat-card pulseiras" id="pulseiras">
+          <div class="cat-card-bg"></div>
+          <img src="img/pulseira2.jpg" alt="Pulseira Dy Luxo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-body">
+            <span class="cat-label">Categoria</span>
+            <h4>Pulseiras</h4>
+            <div class="cat-btn">Ver coleção</div>
+          </div>
+        </a>
+
+        <a href="#" class="cat-card personalizados" id="personalizados">
+          <div class="cat-card-bg"></div>
+          <img src="img/personalizados.jpg" alt="Personalizados Dy Luxo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+          <div class="cat-card-overlay"></div>
+          <div class="cat-card-body">
+            <span class="cat-label">Categoria</span>
+            <h4>Personalizados</h4>
+            <div class="cat-btn">Ver coleção</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="section-heading">
+      <h2>Destaques</h2>
+      <h3>Peças em evidência</h3>
+      <p>Selecionadas com carinho para você.</p>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="img/colar cabeleireira.jpg" alt="Colar Cabeleireira" style="width: 100%; height: 100%; object-fit: cover;">
+          <div class="product-badge">Novo</div>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Profissões</span>
+          <h5>Colar Cabeleireira</h5>
+          <div class="product-price">R$ 95,00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="img/colar coracao.jpg" alt="Colar Coração" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="product-info">
+          <span class="product-category">Colares</span>
+          <h5>Colar Coração</h5>
+          <div class="product-price">R$ 120,00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="img/mix de colares.jpg" alt="Conjunto de Colares" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="product-info">
+          <span class="product-category">Conjuntos</span>
+          <h5>Mix de Colares</h5>
+          <div class="product-price">R$ 175,00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="img/brinco.jpg" alt="Brinco" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="product-info">
+          <span class="product-category">Brincos</span>
+          <h5>Brinco</h5>
+          <div class="product-price">R$ 45,00</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="promo-banner">
+    <div class="promo-inner">
+      <h3>Joias únicas para você</h3>
+      <h2>Personalizados</h2>
+      <p>Crie a joia dos seus sonhos. Feito sob medida, entregue com amor.</p>
+      <a href="#" class="promo-cta">Criar agora</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="img/logo.jpg" alt="Logo" style="width: 40px; height: 40px; border-radius: 50%;">
+          Dy Luxo
+        </a>
+        <p>Semi joias pensadas para mulheres reais.</p>
+      </div>
+
+      <div class="footer-col">
+        <h6>Categorias</h6>
+        <ul>
+          <li><a href="#">Brincos</a></li>
+          <li><a href="#">Colares</a></li>
+          <li><a href="#">Pulseiras</a></li>
+          <li><a href="#">Personalizados</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6>Atendimento</h6>
+        <ul>
+          <li><a href="#">Fale Conosco</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dy Luxo Semi Joias. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

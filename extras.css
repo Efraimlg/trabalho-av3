@@ -1,0 +1,305 @@
+[data-theme="dark"] {
+  --dy-bg:          #111010;
+  --dy-bg-alt:      #191716;
+  --dy-bg-hero:     #1e1c1a;
+  --dy-text:        #ede8e0;
+  --dy-text-muted:  #9a9490;
+  --dy-border:      rgba(255,255,255,0.07);
+  --dy-topbar-bg:   #0c0b0b;
+  --dy-topbar-text: #c5a059;
+  --dy-header-bg:   rgba(17,16,16,0.97);
+  --dy-nav-bg:      #141312;
+  --dy-footer-bg:   #111010;
+  --dy-product-bg:  #1e1c1a;
+}
+
+html,
+body {
+  background-color: var(--dy-bg, #ffffff);
+  color: var(--dy-text, #333333);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] html,
+[data-theme="dark"] body {
+  background-color: #111010;
+}
+
+.topbar {
+  background-color: var(--dy-topbar-bg, #1a1a1a);
+  color: var(--dy-topbar-text, #ffffff);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.topbar a {
+  color: var(--dy-topbar-text, #ffffff);
+}
+
+[data-theme="dark"] .topbar {
+  background-color: #0c0b0b;
+  color: #c5a059;
+}
+
+[data-theme="dark"] .topbar a {
+  color: #c5a059;
+}
+
+header {
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme="dark"] header {
+  background: rgba(17,16,16,0.97) !important;
+  border-bottom-color: rgba(255,255,255,0.07) !important;
+}
+
+header.scrolled {
+  box-shadow: 0 2px 24px rgba(0,0,0,0.35);
+}
+
+[data-theme="dark"] nav {
+  background-color: #141312;
+  border-bottom-color: rgba(255,255,255,0.07);
+}
+
+[data-theme="dark"] .header-search input {
+  background: #191716;
+  border-color: rgba(255,255,255,0.07);
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .logo {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .header-account,
+[data-theme="dark"] .header-cart {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .nav-inner a {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .nav-inner a.highlight {
+  color: #c5a059;
+}
+
+[data-theme="dark"] .nav-inner a:hover {
+  color: #c5a059;
+}
+
+[data-theme="dark"] .hero {
+  background-color: #1e1c1a;
+}
+
+[data-theme="dark"] .hero-eyebrow,
+[data-theme="dark"] .hero-title {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .hero-title span {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .benefits {
+  background-color: #111010;
+  border-bottom-color: rgba(255,255,255,0.07);
+}
+
+[data-theme="dark"] .benefit-text strong {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .benefit-text small {
+  color: #9a9490;
+}
+
+[data-theme="dark"] .section-categories {
+  background-color: #111010;
+}
+
+[data-theme="dark"] .section-heading h3 {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .section-heading p {
+  color: #9a9490;
+}
+
+[data-theme="dark"] .featured {
+  background-color: #191716;
+}
+
+[data-theme="dark"] .product-img {
+  background: #1e1c1a;
+}
+
+[data-theme="dark"] .product-info h5 {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .product-price {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .product-category {
+  color: #9a9490;
+}
+
+[data-theme="dark"] footer {
+  background-color: #111010;
+  border-top-color: rgba(255,255,255,0.07);
+}
+
+[data-theme="dark"] .footer-bottom {
+  border-top-color: rgba(255,255,255,0.07);
+  color: #9a9490;
+}
+
+[data-theme="dark"] .footer-brand p {
+  color: #9a9490;
+}
+
+[data-theme="dark"] .footer-col h6 {
+  color: #ede8e0;
+}
+
+[data-theme="dark"] .footer-col li,
+[data-theme="dark"] .footer-col a {
+  color: #9a9490;
+}
+
+[data-theme="dark"] .footer-col a:hover {
+  color: #c5a059;
+}
+
+#theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.65;
+  flex-shrink: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+#theme-toggle:hover {
+  opacity: 1;
+  transform: rotate(15deg) scale(1.08);
+  color: #c5a059;
+}
+
+#back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 999;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #c5a059;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(197,160,89,0.35);
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s;
+}
+
+#back-to-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+#back-to-top:hover {
+  background: #e2c99d;
+  transform: translateY(-3px);
+}
+
+.dy-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.22,1,0.36,1), transform 0.6s cubic-bezier(0.22,1,0.36,1);
+  will-change: opacity, transform;
+}
+
+.dy-reveal.dy-revealed {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0ms !important;
+}
+
+#whatsapp-toast {
+  position: fixed;
+  bottom: 5.5rem;
+  right: 2rem;
+  z-index: 998;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1a1a1a;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-family: var(--font-sans, sans-serif);
+  font-size: 13px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  pointer-events: none;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  max-width: 320px;
+}
+
+#whatsapp-toast svg  { color: #25D366; flex-shrink: 0; }
+#whatsapp-toast span { flex: 1; line-height: 1.3; }
+
+#whatsapp-toast a {
+  background: #25D366;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+#whatsapp-toast a:hover { background: #1ebe5d; }
+
+#whatsapp-toast-close {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0 2px;
+  flex-shrink: 0;
+  transition: color 0.2s;
+}
+
+#whatsapp-toast-close:hover { color: #fff; }
+
+#whatsapp-toast.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
